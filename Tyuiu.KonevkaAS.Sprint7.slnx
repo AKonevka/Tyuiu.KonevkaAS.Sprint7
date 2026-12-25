@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Project.V4/">
+    <Project Path="Tyuiu.KonevkaAS.Sprint7.Project.V4.Lib/Tyuiu.KonevkaAS.Sprint7.Project.V4.Lib.csproj" Id="2bd0e0ca-6af8-429a-845f-a6cd4633a9f6" />
+    <Project Path="Tyuiu.KonevkaAS.Sprint7.Project.V4.Test/Tyuiu.KonevkaAS.Sprint7.Project.V4.Test.csproj" Id="6fe4d3d5-ade8-4019-ab08-c154cc795e86" />
+    <Project Path="Tyuiu.KonevkaAS.Sprint7.Project.V4/Tyuiu.KonevkaAS.Sprint7.Project.V4.csproj" Id="1a6d4976-bde0-4005-aa18-241b5a37ad7f" />
+  </Folder>
+</Solution>
